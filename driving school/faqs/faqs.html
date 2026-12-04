@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PAL-DUNAMIS DRIVING SCHOOL</title>
+
+    <!-- Icon Libraries -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./contact.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="logo-icon">
+            <img
+              src="../asset/pal-logo1.png"
+              alt="PAL-DUNAMIS Driving School Logo"
+            />
+          </span>
+
+          <span>
+            <strong>PAL-DUNAMIS</strong>
+            <small>DRIVING SCHOOL</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="../index.html">Home</a>
+
+          <a href="../about/about-us.html">About Us</a>
+
+          <a href="../gallery/gallery.html">Gallery</a>
+
+          <a href="./programs.html"> Programs </a>
+
+          <a href="../faqs/faqs.html" class="active">FAQs</a>
+
+          <a href="../contact/contact.html">Contact Us</a>
+
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            <i class="ri-moon-line"></i>
+          </button>
+
+          <a href="../index.html#registration" class="nav-cta">
+            Enroll Now
+            <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+  <body>
+    <!-- ==========================================
+         PAGE HEADER
+    =========================================== -->
+
+    <header class="page_header">
+      <div class="page_header-content">
+        <h2 class="test">Frequently Asked Questions</h2>
+
+        <p class="testing">
+          Looking for answers about our driving lessons and training programmes?
+          We've put together some frequently asked questions to help you
+          understand what PAL-DUNAMIS Driving School has to offer.
+        </p>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         FAQ SECTION
+    =========================================== -->
+
+    <main>
+      <section class="container faqs">
+        <div class="faq-intro">
+          <h3>How Can We Help You?</h3>
+
+          <p>
+            Find answers to common questions about our driving training and
+            services.
+          </p>
+        </div>
+
+        <!-- FAQ 1 -->
+
+        <article class="faq">
+          <button class="faq-head" type="button" aria-expanded="false">
+            <h5>Will you help me process my driver's licence?</h5>
+
+            <i class="uil uil-angle-down" aria-hidden="true"></i>
+          </button>
+
+          <div class="faq-answer">
+            <p>
+              Yes. PAL-DUNAMIS Driving School can assist with driver's licence
+              processing upon your approval. Processing can commence after your
+              training participation certificate has been presented.
+            </p>
+          </div>
+        </article>
+
+        <!-- FAQ 2 -->
+
+        <article class="faq">
+          <button class="faq-head" type="button" aria-expanded="false">
+            <h5>
+              Will I be taught how to drive both manual and automatic cars?
+            </h5>
+
+            <i class="uil uil-angle-down" aria-hidden="true"></i>
+          </button>
+
+          <div class="faq-answer">
+            <p>
+              Yes. Our driving lessons cover both manual and automatic vehicles,
+              helping you develop the practical skills and confidence needed to
+              drive.
+            </p>
+          </div>
+        </article>
+
+        <!-- FAQ 3 -->
+
+        <article class="faq">
+          <button class="faq-head" type="button" aria-expanded="false">
+            <h5>How long is the validity of the training certificate?</h5>
+
+            <i class="uil uil-angle-down" aria-hidden="true"></i>
+          </button>
+
+          <div class="faq-answer">
+            <p>The training certificate is valid for a period of six months.</p>
+          </div>
+        </article>
+
+        <!-- CONTACT CTA -->
+
+        <div class="faq-contact">
+          <h3>Still Have Questions?</h3>
+
+          <p>
+            We are happy to help. Reach out to our team directly for further
+            enquiries about our driving programmes.
+          </p>
+
+          <a href="mailto:pal-dunamis@gmail.com" class="btn primary">
+            Ask Us Directly
+
+            <i class="uil uil-envelope"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer>
+      <div class="container footer_container">
+        <menu class="footer_menu">
+          <a href="#">Privacy</a>
+
+          <a href="#">Terms and Conditions</a>
+
+          <a href="#">Other Interests</a>
+        </menu>
+
+        <menu class="footer_social">
+          <a href="#" aria-label="Facebook">
+            <i class="uil uil-facebook"></i>
+          </a>
+
+          <a href="#" aria-label="Twitter">
+            <i class="uil uil-twitter"></i>
+          </a>
+
+          <a href="#" aria-label="Instagram">
+            <i class="uil uil-instagram"></i>
+          </a>
+        </menu>
+      </div>
+
+      <small>
+        &copy; 2026 PAL-DUNAMIS Driving School. All rights reserved.
+      </small>
+    </footer>
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="../main.js"></script>
+
+    <!-- FAQ ACCORDION -->
+
+    <script>
+      const faqs = document.querySelectorAll(".faq");
+
+      faqs.forEach((faq) => {
+        const faqHead = faq.querySelector(".faq-head");
+        const icon = faqHead.querySelector("i");
+
+        faqHead.addEventListener("click", () => {
+          // Check whether the current FAQ is already open
+          const isOpen = faq.classList.contains("show");
+
+          // Close all FAQ items
+          faqs.forEach((item) => {
+            item.classList.remove("show");
+
+            item
+              .querySelector(".faq-head")
+              .setAttribute("aria-expanded", "false");
+
+            item.querySelector("i").className = "uil uil-angle-down";
+          });
+
+          // Open the selected FAQ if it was previously closed
+          if (!isOpen) {
+            faq.classList.add("show");
+
+            faqHead.setAttribute("aria-expanded", "true");
+
+            icon.className = "uil uil-angle-up";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

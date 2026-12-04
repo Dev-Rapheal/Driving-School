@@ -1,0 +1,197 @@
+/* ==============================
+   ABOUT US PAGE
+================================ */
+
+.page_header {
+  min-height: 420px;
+  background:
+    linear-gradient(rgba(11, 31, 51, 0.75), rgba(11, 31, 51, 0.85)),
+    url("../asset/Untitled.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1.5rem;
+  text-align: center;
+}
+
+.page_header-content {
+  max-width: 850px;
+  color: #ffffff;
+}
+
+.page_header-content h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+
+.page_header-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #e5eaf0;
+}
+
+/* ==============================
+   ABOUT SECTION
+================================ */
+
+.about {
+  padding: 4rem 0;
+}
+
+.about_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+}
+
+.about_image,
+.about_images {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+  transition: var(--transition);
+}
+
+.about_image:hover,
+.about_images:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.2);
+}
+
+.about_image img,
+.about_images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about_story h2 {
+  font-size: 1.8rem;
+  color: var(--color-gray-900);
+  margin-bottom: 0.8rem;
+}
+
+.about_story h2 span {
+  color: #d6a84f;
+}
+
+.about_story p {
+  margin-bottom: 1.2rem;
+  line-height: 1.8;
+  color: var(--color-gray-700);
+  overflow-wrap: break-word;
+}
+
+.name {
+  display: block;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ==============================
+   INSTRUCTORS SECTION
+================================ */
+
+.instructors {
+  background: var(--color-gray-0);
+  padding: 5rem 0;
+}
+
+.instructors h2,
+.instructors > p {
+  text-align: center;
+}
+
+.instructors-list {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.instructor {
+  background: #ffffff;
+  border-radius: var(--radius-6);
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+  transition: var(--transition);
+}
+
+.instructor:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.instructor img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.instructors h4 {
+  margin: 1.5rem 0 0.6rem;
+  font-size: 1.2rem;
+}
+
+.instructor p {
+  padding-bottom: 1.5rem;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media screen and (max-width: 900px) {
+  .about_container {
+    gap: 2.5rem;
+  }
+
+  .about_image,
+  .about_images {
+    height: 350px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .page_header {
+    min-height: 350px;
+    padding: 4rem 1.2rem;
+  }
+
+  .about_container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1rem 0;
+  }
+
+  .about_image,
+  .about_images {
+    height: 320px;
+    border-radius: 1rem;
+    box-shadow: none;
+  }
+
+  .about_story h2 {
+    font-size: 1.5rem;
+  }
+
+  .instructors-list {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    width: 90%;
+    margin-inline: auto;
+  }
+
+  .instructor img {
+    height: 280px;
+  }
+}

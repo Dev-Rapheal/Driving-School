@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Learn to drive confidently with PAL-DUNAMIS Driving School. Explore regular driving lessons, flexible working-class schedules, and advanced driving training."
+    />
+
+    <meta name="theme-color" content="#0b1f33" />
+
+    <title>PAL-DUNAMIS Driving School</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./programs.css" />
+    <link rel="stylesheet" href="../about/about-us.css" />
+    <link rel="stylesheet" href="../about-us/about-us.html" />
+
+    <!-- Remix Icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="logo-icon">
+            <img
+              src="../asset/pal-logo1.png"
+              alt="PAL-DUNAMIS Driving School Logo"
+            />
+          </span>
+
+          <span>
+            <strong>PAL-DUNAMIS</strong>
+            <small>DRIVING SCHOOL</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <i class="ri-menu-line"></i>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="../index.html">Home</a>
+
+          <a href="../about/about-us.html">About Us</a>
+
+          <a href="../gallery/gallery.html">Gallery</a>
+
+          <a href="./programs.html" class="active"> Programs </a>
+
+          <a href="../faqs/faqs.html">FAQs</a>
+
+          <a href="../contact/contact.html">Contact Us</a>
+
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            <i class="ri-moon-line"></i>
+          </button>
+
+          <a href="#registration" class="nav-cta">
+            Enroll Now
+            <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header href="../.html" class="program-hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="section-label"> YOUR JOURNEY STARTS HERE </span>
+
+        <h1>
+          Learn to Drive.<br />
+          <span>Drive with Confidence.</span>
+        </h1>
+
+        <p>
+          At PAL-DUNAMIS Driving School, we combine practical driving lessons,
+          road safety education, and experienced instruction to help you become
+          a confident and responsible driver.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#program-list" class="btn btn-primary">
+            Explore Our Programs
+            <i class="ri-arrow-down-line"></i>
+          </a>
+
+          <a href="#registration" class="btn btn-outline"> Register Today </a>
+        </div>
+
+        <div class="hero-trust">
+          <div>
+            <i class="ri-shield-check-line"></i>
+            <span>Safety First</span>
+          </div>
+
+          <div>
+            <i class="ri-steering-2-line"></i>
+            <span>Practical Training</span>
+          </div>
+
+          <div>
+            <i class="ri-user-star-line"></i>
+            <span>Student-Focused</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Programs Section -->
+    <section class="programs-section" id="program-list">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label"> OUR TRAINING PROGRAMS </span>
+
+          <h2>Find the Right Program for You</h2>
+
+          <p>
+            Whether you are learning to drive for the first time or improving
+            your driving skills, we have a program designed to suit your needs.
+          </p>
+        </div>
+
+        <div class="program-grid">
+          <!-- Regular Program -->
+          <article class="program-card">
+            <div class="program-image">
+              <img
+                src="../asset/DRIVING 1.jpeg"
+                alt="Practical driving lesson for beginners"
+                loading="lazy"
+              />
+
+              <span class="program-badge"> BEGINNERS </span>
+            </div>
+
+            <div class="program-content">
+              <div class="program-meta">
+                <span>
+                  <i class="ri-calendar-line"></i>
+                  1 Month
+                </span>
+
+                <span>
+                  <i class="ri-car-line"></i>
+                  Practical + Theory
+                </span>
+              </div>
+
+              <h3>Regular Driving Program</h3>
+
+              <p>
+                Build a strong driving foundation through structured lessons
+                covering vehicle control, road signs, traffic rules, and safe
+                driving practices.
+              </p>
+
+              <button class="program-details-btn" data-program="regular">
+                View Program Details
+                <i class="ri-arrow-right-line"></i>
+              </button>
+
+              <a
+                href="#registration"
+                class="btn btn-dark enroll-btn"
+                data-course="Regular Driving Program"
+              >
+                Enroll in This Program
+              </a>
+            </div>
+          </article>
+
+          <!-- Working Class Program -->
+          <article class="program-card">
+            <div class="program-image">
+              <img
+                src="../asset/DRIVING 2.jpeg"
+                alt="Driving instructor teaching a student"
+                loading="lazy"
+              />
+
+              <span class="program-badge"> FLEXIBLE LEARNING </span>
+            </div>
+
+            <div class="program-content">
+              <div class="program-meta">
+                <span>
+                  <i class="ri-calendar-line"></i>
+                  2 Weeks
+                </span>
+
+                <span>
+                  <i class="ri-time-line"></i>
+                  Flexible Schedule
+                </span>
+              </div>
+
+              <h3>Working-Class Program</h3>
+
+              <p>
+                Learn essential driving skills through an intensive training
+                schedule designed for working professionals and busy
+                individuals.
+              </p>
+
+              <button class="program-details-btn" data-program="working">
+                View Program Details
+                <i class="ri-arrow-right-line"></i>
+              </button>
+
+              <a
+                href="#registration"
+                class="btn btn-dark enroll-btn"
+                data-course="Working-Class Program"
+              >
+                Enroll in This Program
+              </a>
+            </div>
+          </article>
+
+          <!-- Advanced Program -->
+          <article class="program-card">
+            <div class="program-image">
+              <img
+                src="../asset/practical1.jpeg"
+                alt="Practical vehicle manoeuvring lesson"
+                loading="lazy"
+              />
+
+              <span class="program-badge"> SKILL DEVELOPMENT </span>
+            </div>
+
+            <div class="program-content">
+              <div class="program-meta">
+                <span>
+                  <i class="ri-steering-2-line"></i>
+                  Practical Training
+                </span>
+
+                <span>
+                  <i class="ri-roadster-line"></i>
+                  Skill Improvement
+                </span>
+              </div>
+
+              <h3>Advanced Driving Program</h3>
+
+              <p>
+                Improve your existing driving abilities with focused lessons on
+                reversing, parking, manoeuvring, and other practical driving
+                techniques.
+              </p>
+
+              <button class="program-details-btn" data-program="advanced">
+                View Program Details
+                <i class="ri-arrow-right-line"></i>
+              </button>
+
+              <a
+                href="#registration"
+                class="btn btn-dark enroll-btn"
+                data-course="Advanced Driving Program"
+              >
+                Enroll in This Program
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Details Modal -->
+    <div
+      class="modal"
+      id="programModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-content">
+        <button
+          class="modal-close"
+          id="modalClose"
+          aria-label="Close program details"
+        >
+          <i class="ri-close-line"></i>
+        </button>
+
+        <span class="section-label"> PROGRAM OVERVIEW </span>
+
+        <h2 id="modalTitle">Program Details</h2>
+
+        <p id="modalDescription"></p>
+
+        <h3>What You Will Learn</h3>
+
+        <ul id="modalTopics"></ul>
+
+        <a href="#registration" class="btn btn-primary" id="modalEnroll">
+          Register for This Program
+          <i class="ri-arrow-right-line"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <section class="why-section">
+      <div class="container why-grid">
+        <div class="why-content">
+          <span class="section-label"> WHY PAL-DUNAMIS? </span>
+
+          <h2>
+            More Than Driving Lessons.
+            <span>A Foundation for Safer Roads.</span>
+          </h2>
+
+          <p>
+            Our goal is to help learners develop the knowledge, confidence, and
+            practical skills required to navigate the road responsibly.
+          </p>
+
+          <div class="why-list">
+            <div class="why-item">
+              <span class="why-icon">
+                <i class="ri-shield-check-line"></i>
+              </span>
+
+              <div>
+                <h4>Safety-Focused Training</h4>
+                <p>
+                  Learn the importance of road safety, traffic regulations, and
+                  responsible driving.
+                </p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-icon">
+                <i class="ri-steering-2-line"></i>
+              </span>
+
+              <div>
+                <h4>Hands-On Experience</h4>
+                <p>Develop practical driving skills through guided lessons.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-icon">
+                <i class="ri-calendar-check-line"></i>
+              </span>
+
+              <div>
+                <h4>Training Options</h4>
+                <p>
+                  Choose a training program that aligns with your experience and
+                  availability.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-image">
+          <img
+            src="../asset/practical1.jpeg"
+            alt="Practical driving training"
+            loading="lazy"
+          />
+
+          <div class="image-caption">
+            <i class="ri-steering-2-fill"></i>
+
+            <div>
+              <strong>Start Your Driving Journey</strong>
+              <span>Learn. Practise. Drive Safely.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration-section" id="registration">
+      <div class="container registration-grid">
+        <div class="registration-info">
+          <span class="section-label"> TAKE THE FIRST STEP </span>
+
+          <h2>Ready to Get Behind the Wheel?</h2>
+
+          <p>
+            Complete the form to enquire about your preferred driving program.
+            Your information will be prepared for submission through WhatsApp.
+          </p>
+
+          <div class="contact-detail">
+            <i class="ri-whatsapp-line"></i>
+
+            <div>
+              <strong>Quick Registration</strong>
+              <span> Send your enquiry directly to our WhatsApp. </span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <i class="ri-information-line"></i>
+
+            <div>
+              <strong>Need More Information?</strong>
+              <span>
+                Ask about fees, schedules, and available training dates before
+                enrolling.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <form class="registration-form" id="registrationForm">
+          <h3>Register Your Interest</h3>
+
+          <p>Fill in your details to get started.</p>
+
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="e.g. 08012345678"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="course">Select a Program</label>
+
+            <select id="course" name="course" required>
+              <option value="">Choose a program</option>
+
+              <option value="Regular Driving Program">
+                Regular Driving Program
+              </option>
+
+              <option value="Working-Class Program">
+                Working-Class Program
+              </option>
+
+              <option value="Advanced Driving Program">
+                Advanced Driving Program
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Information</label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Ask a question or tell us your preferred training schedule."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">
+            Submit Registration Enquiry
+            <i class="ri-whatsapp-line"></i>
+          </button>
+
+          <small class="form-note">
+            Your WhatsApp application will open for you to review and send. Your
+            enquiry is not submitted automatically.
+          </small>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo">
+            <span class="logo-icon">
+              <i class="ri-steering-2-fill"></i>
+            </span>
+
+            <span>
+              <strong>PAL-DUNAMIS</strong>
+              <small>DRIVING SCHOOL</small>
+            </span>
+          </a>
+
+          <p>
+            Helping learners build driving confidence, practical skills, and
+            safer road habits.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+
+          <a href="../index.html">Home</a>
+          <a href="../about/about-us.html">About Us</a>
+          <a href="../gallery/gallery.html">Gallery</a>
+          <a href="./programs.html">Our Programs</a>
+          <a href="../faqs/faqs.html">FAQs</a>
+          <a href="../contact/contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Our Programs</h4>
+
+          <a href="#program-list">Regular Training</a>
+          <a href="#program-list">Working-Class Training</a>
+          <a href="#program-list">Advanced Training</a>
+          <a href="#registration">Registration Enquiry</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Connect With Us</h4>
+
+          <p>
+            Have questions about our training programs? Contact us to learn
+            more.
+          </p>
+
+          <div class="social-links">
+            <a
+              href="https://www.facebook.com/pal-dunamis"
+              aria-label="Facebook"
+            >
+              <i class="ri-facebook-fill"></i>
+            </a>
+
+            <a
+              href="https://www.instagram.com/pal_dunamis"
+              aria-label="Instagram"
+            >
+              <i class="ri-instagram-line"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@pal-dunamis" aria-label="TikTok">
+              <i class="ri-tiktok-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            &copy; <span id="currentYear">2026</span>
+            PAL-DUNAMIS Driving School. All rights reserved.
+          </p>
+
+          <a href="../contact/contact.html"> Contact Our Team </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="#registration"
+      class="whatsapp-float"
+      aria-label="Register through WhatsApp"
+    >
+      <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

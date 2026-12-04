@@ -1,0 +1,377 @@
+/* ==========================================
+   PAL-DUNAMIS DRIVING SCHOOL
+   FAQ PAGE STYLESHEET
+========================================== */
+
+:root {
+  --primary: #0b1f33;
+  --primary-light: #142f49;
+  --gold: #c9a34e;
+  --white: #ffffff;
+  --light-bg: #f5f7fa;
+  --text: #010a14;
+  --border: #e5e9ef;
+  --transition: all 0.3s ease;
+  --radius: 12px;
+}
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.page_header {
+  min-height: 300px;
+  padding: 5rem 8%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page_header-content {
+  max-width: 750px;
+}
+
+.page_header-content h2 {
+  color: var(--white);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.page_header-content h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--gold);
+  margin: 15px auto 0;
+  border-radius: 5px;
+}
+
+.page_header-content p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   FAQ SECTION
+========================================== */
+
+.faqs {
+  max-width: 900px;
+  margin: auto;
+  padding: 5rem 2rem;
+}
+
+.faq-intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.faq-intro h3 {
+  color: var(--primary);
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.faq-intro p {
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   FAQ CARD
+========================================== */
+
+.faq {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq:hover {
+  border-color: var(--gold);
+  box-shadow: 0 5px 20px rgba(11, 31, 51, 0.06);
+}
+
+.faq.show {
+  border-color: var(--gold);
+}
+
+/* ==========================================
+   FAQ QUESTION
+========================================== */
+
+.faq-head {
+  width: 100%;
+  padding: 1.5rem;
+  background: transparent;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-head h5 {
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.faq-head i {
+  color: var(--gold);
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.faq.show .faq-head i {
+  transform: rotate(180deg);
+}
+
+/* ==========================================
+   FAQ ANSWER
+========================================== */
+
+/* ==========================================
+   FAQ ANSWER
+========================================== */
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
+.faq-answer p {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 1.5rem;
+  color: #263747;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.8;
+  opacity: 0;
+  transition:
+    opacity 0.35s ease,
+    padding 0.35s ease;
+}
+
+.faq.show .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq.show .faq-answer p {
+  padding: 0 1.5rem 1.5rem;
+  opacity: 1;
+}
+
+/* DARK MODE */
+body.dark-theme .faq-answer p {
+  color: #e0e7ef;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+  background: var(--primary);
+  color: var(--white);
+  padding: 3rem 8% 1.5rem;
+  text-align: center;
+}
+
+.footer_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+
+  max-width: 1150px;
+  margin: auto;
+  padding-bottom: 2rem;
+}
+
+.footer_menu,
+.footer_social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer_menu a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.footer_menu a:hover {
+  color: var(--gold);
+}
+
+.footer_social a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--primary-light);
+  color: var(--white);
+
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.2rem;
+
+  transition: var(--transition);
+}
+
+.footer_social a:hover {
+  background: var(--gold);
+  color: var(--primary);
+  transform: translateY(-4px);
+}
+
+footer > small {
+  display: block;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.85rem;
+}
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+body.dark-theme .faqs {
+  background: transparent;
+}
+
+body.dark-theme .faq {
+  background: #17283a;
+  border-color: #26394c;
+}
+
+body.dark-theme .faq-head h5 {
+  color: var(--white);
+}
+
+body.dark-theme .faq-answer p {
+  color: #c1cbd5;
+}
+
+body.dark-theme .faq-intro h3 {
+  color: var(--white);
+}
+
+body.dark-theme .faq-intro p {
+  color: #c1cbd5;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 768px) {
+  .page_header {
+    min-height: 270px;
+    padding: 4rem 6%;
+  }
+
+  .faqs {
+    padding: 4rem 5%;
+  }
+
+  .footer_container {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 600px) {
+  .page_header-content h2 {
+    font-size: 2rem;
+  }
+
+  .page_header-content p {
+    font-size: 0.9rem;
+  }
+
+  .faqs {
+    padding: 3rem 5%;
+  }
+
+  .faq-intro h3 {
+    font-size: 1.5rem;
+  }
+
+  .faq-head {
+    padding: 1.2rem;
+  }
+
+  .faq-head h5 {
+    font-size: 0.9rem;
+  }
+
+  .faq-answer p {
+    font-size: 0.88rem;
+  }
+
+  .faq-contact {
+    padding: 2.5rem 1.2rem;
+  }
+
+  .faq-contact h3 {
+    font-size: 1.5rem;
+  }
+
+  .footer_menu {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+========================================== */
+
+@media screen and (max-width: 380px) {
+  .page_header-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .faq-head {
+    padding: 1rem;
+  }
+
+  .faq-contact {
+    padding: 2rem 1rem;
+  }
+}

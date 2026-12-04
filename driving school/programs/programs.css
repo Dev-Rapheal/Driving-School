@@ -1,0 +1,79 @@
+.page_header {
+    background: url(../asset/practical1.jpeg) center center/cover;
+}
+
+.programs {
+    margin: 4rem 0;
+}
+
+.programs-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1.2rem;
+}
+
+.program {
+    background: var(--color-gray-0);
+    display: flex;
+    text-align: left;
+    color: var(--color-gray-700);
+    border-radius: var(--radius-4);
+    overflow: hidden;
+} 
+
+.program.active {
+    background: var(--color-primary);
+    box-shadow: 0 0.7rem 0 var(--color-gray-300);
+}
+
+.program.active * {
+    color: var(--color-gray-0);
+}
+
+.program-image {
+    height: 100%;
+    width: 18rem;
+}
+
+.program-info {
+    padding: 1rem;
+}
+
+.program-info h4 {
+    color: var(--color-primary);
+}
+
+.program h4 {
+    color: rgb(240, 10, 10);
+}
+
+.program-info p {
+    font-size: 0.85rem;
+    margin: 0.8rem 0 1.3rem;
+}  
+
+.program-info small {
+    display: block;
+    font: 0.7rem;
+    color: rgb(240, 10, 10);
+    transition: var(--transition);
+}
+
+.program:hover small {
+    letter-spacing: 2px;
+}
+
+@media screen and (max-width: 600px) {
+    .programs-menu {
+        gap: 1rem;
+    }
+
+    .programDetails-container{
+        grid-template-columns: 1fr;
+    }
+
+    .programdetails-images {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}

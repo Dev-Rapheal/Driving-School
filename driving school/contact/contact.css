@@ -1,0 +1,469 @@
+/* ==========================================
+   PAL-DUNAMIS DRIVING SCHOOL
+   CONTACT PAGE STYLESHEET
+========================================== */
+
+/* ROOT VARIABLES */
+
+:root {
+  --contact-primary: #0b1f33;
+  --contact-primary-light: #142f49;
+  --contact-gold: #c9a34e;
+  --contact-white: #ffffff;
+  --contact-light: #f5f7fa;
+  --contact-text: #536170;
+  --contact-border: #e5e9ef;
+
+  --contact-radius: 12px;
+  --contact-transition: all 0.3s ease;
+}
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.page-header {
+  min-height: 320px;
+  background: linear-gradient(
+    135deg,
+    rgba(11, 31, 51, 0.97),
+    rgba(20, 47, 73, 0.9)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5rem 8%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative background */
+
+.page-header::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border: 1px solid rgba(201, 163, 78, 0.25);
+  border-radius: 50%;
+  top: -100px;
+  right: -50px;
+}
+
+.page-header::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(201, 163, 78, 0.2);
+  border-radius: 50%;
+  bottom: -80px;
+  left: -40px;
+}
+
+.page-header-content {
+  max-width: 750px;
+  position: relative;
+  z-index: 1;
+}
+
+.page-header-content h2 {
+  color: var(--contact-white);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  letter-spacing: -1px;
+}
+
+.page-header-content h2::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: var(--contact-gold);
+  margin: 15px auto 0;
+  border-radius: 5px;
+}
+
+.page-header-content p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  line-height: 1.9;
+  max-width: 680px;
+  margin: auto;
+}
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.contact {
+  background: var(--contact-light);
+  padding: 6rem 8%;
+}
+
+.contact-container {
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* ==========================================
+   CONTACT SOCIAL ICONS
+========================================== */
+
+.contact-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.contact-item {
+  width: 75px;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--contact-primary);
+  color: var(--contact-white);
+
+  border-radius: var(--contact-radius);
+  border: 1px solid transparent;
+
+  text-decoration: none;
+  font-size: 2rem;
+
+  transition: var(--contact-transition);
+  box-shadow: 0 8px 20px rgba(11, 31, 51, 0.12);
+}
+
+.contact-item:hover {
+  background: var(--contact-gold);
+  color: var(--contact-primary);
+
+  transform: translateY(-7px);
+  border-color: var(--contact-gold);
+
+  box-shadow: 0 12px 25px rgba(201, 163, 78, 0.25);
+}
+
+.contact-item i {
+  transition: var(--contact-transition);
+}
+
+.contact-item:hover i {
+  transform: scale(1.15);
+}
+
+/* ==========================================
+   BRANCH ADDRESS SECTION
+========================================== */
+
+.address {
+  width: 100%;
+}
+
+.address-details {
+  background: var(--contact-white);
+  padding: 3rem;
+
+  border-radius: 16px;
+  border: 1px solid var(--contact-border);
+
+  box-shadow: 0 10px 35px rgba(11, 31, 51, 0.06);
+}
+
+.address-details h4 {
+  color: var(--contact-gold);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  margin-bottom: 0.8rem;
+}
+
+.address-details h2 {
+  color: var(--contact-primary);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+/* BRANCH LIST */
+
+.address-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.address-details ul li {
+  padding: 1.5rem;
+  margin-bottom: 1.2rem;
+
+  background: var(--contact-light);
+  border-left: 4px solid var(--contact-gold);
+
+  border-radius: 0 var(--contact-radius) var(--contact-radius) 0;
+
+  transition: var(--contact-transition);
+}
+
+.address-details ul li:last-child {
+  margin-bottom: 0;
+}
+
+.address-details ul li:hover {
+  transform: translateX(7px);
+  background: #eef1f5;
+}
+
+.address-details ul li p {
+  color: var(--contact-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.address-details ul li small {
+  color: var(--contact-text);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+  background: var(--contact-primary);
+  color: var(--contact-white);
+
+  padding: 3rem 8% 1.5rem;
+  text-align: center;
+}
+
+.footer_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+  gap: 2rem;
+
+  max-width: 1150px;
+  margin: auto;
+  padding-bottom: 2rem;
+}
+
+.footer_menu,
+.footer_social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer_menu a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 0.9rem;
+
+  transition: var(--contact-transition);
+}
+
+.footer_menu a:hover {
+  color: var(--contact-gold);
+}
+
+.footer_social a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--contact-white);
+  background: var(--contact-primary-light);
+
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.2rem;
+
+  transition: var(--contact-transition);
+}
+
+.footer_social a:hover {
+  background: var(--contact-gold);
+  color: var(--contact-primary);
+
+  transform: translateY(-4px);
+}
+
+footer > small {
+  display: block;
+  color: rgba(255, 255, 255, 0.65);
+
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+  font-size: 0.85rem;
+}
+
+/* ==========================================
+   DARK MODE SUPPORT
+========================================== */
+
+body.dark-theme .contact {
+  background: #101b29;
+}
+
+body.dark-theme .address-details {
+  background: #17283a;
+  border-color: #26394c;
+}
+
+body.dark-theme .address-details h2,
+body.dark-theme .address-details ul li p {
+  color: var(--contact-white);
+}
+
+body.dark-theme .address-details ul li {
+  background: #203449;
+}
+
+body.dark-theme .address-details ul li:hover {
+  background: #29435c;
+}
+
+body.dark-theme .address-details ul li small {
+  color: #c1cbd5;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .contact-list {
+    gap: 2rem;
+  }
+
+  .address-details {
+    padding: 2.5rem;
+  }
+
+  .footer_container {
+    justify-content: center;
+    flex-direction: column;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 600px) {
+  .page-header {
+    min-height: 280px;
+    padding: 4rem 6%;
+  }
+
+  .page-header-content h2 {
+    font-size: 2.4rem;
+  }
+
+  .page-header-content p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  .contact {
+    padding: 4rem 6%;
+  }
+
+  .contact-container {
+    gap: 2.5rem;
+  }
+
+  .contact-list {
+    gap: 1rem;
+  }
+
+  .contact-item {
+    width: 60px;
+    height: 60px;
+    font-size: 1.6rem;
+  }
+
+  .address-details {
+    padding: 1.5rem;
+  }
+
+  .address-details h2 {
+    font-size: 1.6rem;
+  }
+
+  .address-details ul li {
+    padding: 1.2rem;
+  }
+
+  .address-details ul li p {
+    font-size: 0.9rem;
+  }
+
+  .footer_menu {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer_social {
+    gap: 1rem;
+  }
+
+  footer {
+    padding: 2.5rem 6% 1.5rem;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+========================================== */
+
+@media screen and (max-width: 380px) {
+  .page-header-content h2 {
+    font-size: 2rem;
+  }
+
+  .contact-item {
+    width: 52px;
+    height: 52px;
+    font-size: 1.4rem;
+  }
+
+  .address-details {
+    padding: 1.2rem;
+  }
+}
